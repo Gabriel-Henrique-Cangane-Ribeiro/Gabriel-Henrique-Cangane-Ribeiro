@@ -1,19 +1,48 @@
-# Gabriel Henrique
+<h1 align="center">Gabriel Henrique</h1>
 
-**Engenheiro de Dados · Analytics · Business Intelligence**
+<p align="center">
+  <b>Engenheiro de Dados · Analytics · Business Intelligence</b><br>
+  Dados para meios de pagamento e crédito, do sistema transacional ao indicador.
+</p>
 
-Trabalho com dados no setor de meios de pagamento e crédito. Construo e mantenho os pipelines que levam a informação dos sistemas transacionais até os indicadores que a operação e a diretoria usam para decidir.
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-1f6feb?style=flat-square" alt="Python">
+  <img src="https://img.shields.io/badge/SQL-1f6feb?style=flat-square" alt="SQL">
+  <img src="https://img.shields.io/badge/PostgreSQL-1f6feb?style=flat-square" alt="PostgreSQL">
+  <img src="https://img.shields.io/badge/SQL%20Server-1f6feb?style=flat-square" alt="SQL Server">
+  <img src="https://img.shields.io/badge/AWS-1f6feb?style=flat-square" alt="AWS">
+  <img src="https://img.shields.io/badge/Power%20BI-1f6feb?style=flat-square" alt="Power BI">
+  <img src="https://img.shields.io/badge/Metabase-1f6feb?style=flat-square" alt="Metabase">
+  <a href="https://www.linkedin.com/in/gabriel-henrique-cangane-ribeiro/"><img src="https://img.shields.io/badge/LinkedIn-0a66c2?style=flat-square" alt="LinkedIn"></a>
+</p>
 
-## O que faço hoje
+<p align="center">
+  <img src="/metrics.overview.svg" width="49%" align="top" alt="Atividade no GitHub: commits, pull requests e calendário de contribuições">
+  <img src="/metrics.stack.svg" width="49%" align="top" alt="Linguagens mais usadas e projeto em destaque">
+</p>
 
-Atuo de ponta a ponta em projetos de dados, da integração das fontes até o dashboard:
+<p align="center"><sub>Painel atualizado todos os dias por GitHub Actions. Inclui contribuições em repositórios privados.</sub></p>
 
-- **Pipelines ETL/ELT em Python**: integração de bancos relacionais, APIs e planilhas, com transformação e carga em camadas bronze, silver e gold.
-- **Ambientes multi-tenant**: migração, integração e reestruturação de bancos de dados que atendem vários clientes na mesma plataforma.
-- **SQL e modelagem**: desenvolvimento e otimização de consultas e estruturação de bancos relacionais em PostgreSQL, SQL Server e serviços de banco de dados da AWS.
-- **BI e modelos analíticos**: dashboards em Power BI (DAX, Power Query) e Metabase, traduzindo requisitos de negócio em indicadores.
-- **Automação**: rotinas de processamento e integração que deixam os processos mais rápidos e confiáveis.
-- **IA e estatística**: exploração de análise estatística e modelagem preditiva para encontrar oportunidades de melhoria.
+---
+
+## Sobre mim
+
+Sou engenheiro de dados com atuação multidisciplinar em engenharia de dados, analytics e business intelligence. Trabalho no setor de meios de pagamento e crédito, onde construo e mantenho os pipelines que levam a informação dos sistemas transacionais até os indicadores usados pela operação e pela diretoria.
+
+Gosto de acompanhar o dado de ponta a ponta: da integração da fonte à regra de negócio, e dela ao dashboard. Meu interesse de longo prazo é o mercado financeiro, e é para ele que direciono meus estudos em engenharia de dados, ciência de dados e inteligência artificial.
+
+## Atuação atual
+
+| Frente | O que faço |
+|---|---|
+| **Pipelines ETL/ELT** | Desenvolvimento e manutenção em Python: integração de diferentes fontes, processamento, transformação e carga em camadas bronze, silver e gold. |
+| **Automação** | Rotinas de processamento e integração que aumentam a eficiência e a confiabilidade dos processos. |
+| **SQL e modelagem** | Desenvolvimento, otimização e manutenção de consultas; modelagem e estruturação de bancos de dados relacionais. |
+| **Migração e integração** | Projetos de migração, integração e reestruturação de bancos de dados, incluindo ambientes multi-tenant. |
+| **Bancos de dados** | PostgreSQL, Microsoft SQL Server e serviços de banco de dados da AWS, com atenção a desempenho, organização e disponibilidade. |
+| **BI e analytics** | Dashboards e modelos analíticos em Power BI (DAX, Power Query) e Metabase, transformando requisitos de negócio em indicadores. |
+| **Requisitos** | Análise de requisitos técnicos e de negócio para o desenho de soluções orientadas a dados. |
+| **IA e estatística** | Exploração de inteligência artificial, análise estatística e modelagem preditiva para identificar oportunidades de melhoria. |
 
 ## Tecnologias
 
@@ -23,30 +52,25 @@ Atuo de ponta a ponta em projetos de dados, da integração das fontes até o da
 | Processamento | Polars, SQLAlchemy |
 | Bancos de dados | PostgreSQL, Microsoft SQL Server, AWS |
 | BI | Power BI, DAX, Power Query, Metabase |
-| Infraestrutura | Docker, Git |
+| Infraestrutura | Docker, Git, GitHub Actions |
 
 ## Projetos
 
-- **[nexo-gamified-productivity-pwa](https://github.com/Gabriel-Henrique-Cangane-Ribeiro/nexo-gamified-productivity-pwa)**: PWA offline em JavaScript puro que organiza tarefas, projetos e habilidades com progressão de jogo (XP, nível, patente). Build com Vite, testes automatizados do motor e da interface e integração contínua no GitHub Actions.
-
-## Para onde estou indo
-
-Meu interesse é o mercado financeiro, e é nele que quero me aprofundar:
-
-- **Engenharia de dados para finanças**: pagamentos, crédito e risco, onde qualidade, rastreabilidade e conciliação dos dados não são opcionais.
-- **Ciência de dados em crédito e fraude**: modelos preditivos aplicados a concessão, cobrança e prevenção de perdas.
-- **Engenharia de IA e machine learning**: levar modelos do experimento para a produção, com dados confiáveis por trás.
-- **Entender o negócio, não só a tabela**: saber como o dinheiro circula em cada operação que os dados descrevem.
+**[nexo-gamified-productivity-pwa](https://github.com/Gabriel-Henrique-Cangane-Ribeiro/nexo-gamified-productivity-pwa)**
+PWA offline em JavaScript puro que organiza tarefas, projetos e habilidades com progressão de jogo (XP, nível, patente). Build com Vite, testes automatizados do motor e da interface e integração contínua no GitHub Actions.
 
 ## Formação
 
 - **Tecnólogo em Análise e Desenvolvimento de Sistemas**, concluído (2023–2024).
 - **Inglês**: curso intensivo na Hugle Education, com início em janeiro de 2027 e duração de 2 anos e 6 meses.
 
+## Para onde estou indo
+
+- **Engenharia de dados para finanças**: pagamentos, crédito e risco, onde qualidade, rastreabilidade e conciliação dos dados não são opcionais.
+- **Ciência de dados em crédito e fraude**: modelos preditivos aplicados a concessão, cobrança e prevenção de perdas.
+- **Engenharia de IA e machine learning**: levar modelos do experimento para a produção, com dados confiáveis por trás.
+- **Entender o negócio, não só a tabela**: saber como o dinheiro circula em cada operação que os dados descrevem.
+
 ## Contato
 
 [LinkedIn](https://www.linkedin.com/in/gabriel-henrique-cangane-ribeiro/)
-
-## Atividade no GitHub
-
-![Métricas](/github-metrics.svg)
