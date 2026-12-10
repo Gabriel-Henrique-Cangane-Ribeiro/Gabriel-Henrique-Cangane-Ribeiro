@@ -18,7 +18,7 @@
 
 <p align="center">
   <img src="/metrics.overview.svg" width="49%" align="top" alt="Atividade no GitHub: commits, pull requests e calendário de contribuições">
-  <img src="/metrics.stack.svg" width="49%" align="top" alt="Linguagens mais usadas e projeto em destaque">
+  <img src="/metrics.stack.svg" width="49%" align="top" alt="Linguagens mais usadas e projetos em destaque">
 </p>
 
 <p align="center"><sub>Painel atualizado todos os dias por GitHub Actions. Inclui contribuições em repositórios privados.</sub></p>
@@ -56,8 +56,13 @@ Gosto de acompanhar o dado de ponta a ponta: da integração da fonte à regra d
 
 ## Projetos
 
-**[nexo-gamified-productivity-pwa](https://github.com/Gabriel-Henrique-Cangane-Ribeiro/nexo-gamified-productivity-pwa)**
-PWA offline em JavaScript puro que organiza tarefas, projetos e habilidades com progressão de jogo (XP, nível, patente). Build com Vite, testes automatizados do motor e da interface e integração contínua no GitHub Actions.
+| Projeto | O que é | Tecnologias |
+|---|---|---|
+| **[multi-tenant-medallion-etl](https://github.com/Gabriel-Henrique-Cangane-Ribeiro/multi-tenant-medallion-etl)** | Pipeline ETL multi-tenant em camadas bronze, silver e gold. Cada tenant entrega os dados em um formato próprio; o pipeline converge tudo para um modelo único, isola linhas inválidas em quarentena e concilia os totais em centavos entre as camadas. Dados sintéticos. | Python, Polars, DuckDB, SQL, pytest |
+| **[telegram-message-router](https://github.com/Gabriel-Henrique-Cangane-Ribeiro/telegram-message-router)** | Roteador assíncrono de mensagens entre chats do Telegram, com rotas em YAML, filtro por palavras-chave, deduplicação e sincronização de respostas e edições. | Python, asyncio, Telethon, pytest |
+| **[nexo-gamified-productivity-pwa](https://github.com/Gabriel-Henrique-Cangane-Ribeiro/nexo-gamified-productivity-pwa)** | PWA offline que organiza tarefas, projetos e habilidades com progressão de jogo (XP, nível, patente). | JavaScript, Vite, Playwright |
+
+Os três têm testes automatizados e integração contínua no GitHub Actions.
 
 ## Formação
 

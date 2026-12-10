@@ -30,7 +30,7 @@ jobs:
           plugin_isocalendar: yes
           plugin_isocalendar_duration: half-year
 
-      # Cartão direito: linguagens mais usadas e projeto em destaque
+      # Cartão direito: linguagens mais usadas e projetos em destaque
       - name: Stack e projetos
         uses: lowlighter/metrics@latest
         with:
@@ -48,4 +48,7 @@ jobs:
           plugin_languages_details: percentage, bytes-size
           plugin_languages_limit: 6
           plugin_repositories: yes
-          plugin_repositories_featured: Gabriel-Henrique-Cangane-Ribeiro/nexo-gamified-productivity-pwa
+          plugin_repositories_featured: >-
+            Gabriel-Henrique-Cangane-Ribeiro/multi-tenant-medallion-etl,
+            Gabriel-Henrique-Cangane-Ribeiro/telegram-message-router,
+            Gabriel-Henrique-Cangane-Ribeiro/nexo-gamified-productivity-pwa
