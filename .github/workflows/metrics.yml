@@ -50,5 +50,5 @@ jobs:
           plugin_repositories: yes
           plugin_repositories_featured: >-
             Gabriel-Henrique-Cangane-Ribeiro/multi-tenant-medallion-etl,
-            Gabriel-Henrique-Cangane-Ribeiro/telegram-message-router,
+            Gabriel-Henrique-Cangane-Ribeiro/sports-analytics-etl,
             Gabriel-Henrique-Cangane-Ribeiro/nexo-gamified-productivity-pwa

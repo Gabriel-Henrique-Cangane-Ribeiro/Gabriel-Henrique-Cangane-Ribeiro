@@ -58,11 +58,12 @@ Gosto de acompanhar o dado de ponta a ponta: da integração da fonte à regra d
 
 | Projeto | O que é | Tecnologias |
 |---|---|---|
-| **[multi-tenant-medallion-etl](https://github.com/Gabriel-Henrique-Cangane-Ribeiro/multi-tenant-medallion-etl)** | Pipeline ETL multi-tenant em camadas bronze, silver e gold. Cada tenant entrega os dados em um formato próprio; o pipeline converge tudo para um modelo único, isola linhas inválidas em quarentena e concilia os totais em centavos entre as camadas. Dados sintéticos. | Python, Polars, DuckDB, SQL, pytest |
+| **[multi-tenant-medallion-etl](https://github.com/Gabriel-Henrique-Cangane-Ribeiro/multi-tenant-medallion-etl)** | Pipeline ETL multi-tenant em camadas bronze, silver e gold. Cada cliente entrega os dados em um formato próprio; o pipeline converge tudo para um modelo único, isola linhas inválidas em quarentena, confere cada tabela contra um contrato de schema e concilia os totais em centavos entre as camadas. Inclui dicionário de dados gerado e warehouse com um schema por camada. Dados sintéticos. | Python, Polars, DuckDB, SQL, pytest |
+| **[sports-analytics-etl](https://github.com/Gabriel-Henrique-Cangane-Ribeiro/sports-analytics-etl)** | ETL multi-esporte (futebol e hóquei no gelo) que transforma JSON de resultados em um modelo relacional bronze, silver e gold. As diferenças entre os esportes ficam em uma definição declarativa; a carga é idempotente, roda em uma transação e termina com 16 verificações cruzadas em SQL. Ligas fictícias. | Python, SQLAlchemy, SQL, pytest |
 | **[telegram-message-router](https://github.com/Gabriel-Henrique-Cangane-Ribeiro/telegram-message-router)** | Roteador assíncrono de mensagens entre chats do Telegram, com rotas em YAML, filtro por palavras-chave, deduplicação e sincronização de respostas e edições. | Python, asyncio, Telethon, pytest |
 | **[nexo-gamified-productivity-pwa](https://github.com/Gabriel-Henrique-Cangane-Ribeiro/nexo-gamified-productivity-pwa)** | PWA offline que organiza tarefas, projetos e habilidades com progressão de jogo (XP, nível, patente). | JavaScript, Vite, Playwright |
 
-Os três têm testes automatizados e integração contínua no GitHub Actions.
+Os quatro têm testes automatizados e integração contínua no GitHub Actions.
 
 ## Formação
 
