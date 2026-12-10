@@ -38,6 +38,11 @@ Meu interesse é o mercado financeiro, e é nele que quero me aprofundar:
 - **Engenharia de IA e machine learning**: levar modelos do experimento para a produção, com dados confiáveis por trás.
 - **Entender o negócio, não só a tabela**: saber como o dinheiro circula em cada operação que os dados descrevem.
 
+## Formação
+
+- **Tecnólogo em Análise e Desenvolvimento de Sistemas**, concluído (2023–2024).
+- **Inglês**: curso intensivo na Hugle Education, com início em janeiro de 2027 e duração de 2 anos e 6 meses.
+
 ## Contato
 
 [LinkedIn](https://www.linkedin.com/in/gabriel-henrique-cangane-ribeiro/)
