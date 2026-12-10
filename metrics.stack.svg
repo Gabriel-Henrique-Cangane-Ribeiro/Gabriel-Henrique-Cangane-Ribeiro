@@ -21,12 +21,12 @@
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="252.98547416740502" height="8" fill="#3572A5"/>
-                    <rect mask="url(#languages-bar)" x="252.98547416740502" y="0" width="193.40768705801827" height="8" fill="#f1e05a"/>
-                    <rect mask="url(#languages-bar)" x="446.39316122542334" y="0" width="6.302640153288421" height="8" fill="#012456"/>
-                    <rect mask="url(#languages-bar)" x="452.69580137871174" y="0" width="3.845417655359569" height="8" fill="#89e051"/>
-                    <rect mask="url(#languages-bar)" x="456.54121903407133" y="0" width="3.114042754396293" height="8" fill="#3178c6"/>
-                    <rect mask="url(#languages-bar)" x="459.6552617884676" y="0" width="0.3447382115323953" height="8" fill="#C1F12E"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="260.9297110423715" height="8" fill="#3572A5"/>
+                    <rect mask="url(#languages-bar)" x="260.9297110423715" y="0" width="185.98561619971161" height="8" fill="#f1e05a"/>
+                    <rect mask="url(#languages-bar)" x="446.9153272420831" y="0" width="6.06077467977142" height="8" fill="#012456"/>
+                    <rect mask="url(#languages-bar)" x="452.97610192185454" y="0" width="3.6978487414657772" height="8" fill="#89e051"/>
+                    <rect mask="url(#languages-bar)" x="456.6739506633203" y="0" width="2.99454054468323" height="8" fill="#3178c6"/>
+                    <rect mask="url(#languages-bar)" x="459.6684912080035" y="0" width="0.33150879199649136" height="8" fill="#C1F12E"/>
                 </svg>
                 <div class="row fill-width">
                     <section>
@@ -38,8 +38,8 @@
                                 Python
                             </div>
                             <small>
-                                <div>821 kB</div>
-                                <div>55%</div>
+                                <div>880 kB</div>
+                                <div>56.72%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -51,7 +51,7 @@
                             </div>
                             <small>
                                 <div>20.4 kB</div>
-                                <div>1.37%</div>
+                                <div>1.32%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -63,7 +63,7 @@
                             </div>
                             <small>
                                 <div>10.1 kB</div>
-                                <div>0.68%</div>
+                                <div>0.65%</div>
                             </small>
                         </div>
                     </section>
@@ -77,7 +77,7 @@
                             </div>
                             <small>
                                 <div>627 kB</div>
-                                <div>42.05%</div>
+                                <div>40.43%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -89,7 +89,7 @@
                             </div>
                             <small>
                                 <div>12.4 kB</div>
-                                <div>0.84%</div>
+                                <div>0.8%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -125,7 +125,7 @@
                                     </svg>
                                     <div class="name">
                                         <span>Gabriel-Henrique-Cangane-Ribeiro/multi-tenant-medallion-etl</span>
-                                        <span>created 1 hour ago</span>
+                                        <span>created 2 hours ago</span>
                                     </div>
                                 </div>
                                 <div class="field description">Pipeline ETL multi-tenant em Python (Polars, DuckDB) com camadas bronze, silver e gold, quarentena de dados inválidos e conciliação financeira entre camadas. Dados sintéticos.</div>
@@ -171,11 +171,11 @@
                                         <path fill-rule="evenodd" d="M2 2.5A2.5 2.5 0 014.5 0h8.75a.75.75 0 01.75.75v12.5a.75.75 0 01-.75.75h-2.5a.75.75 0 110-1.5h1.75v-2h-8a1 1 0 00-.714 1.7.75.75 0 01-1.072 1.05A2.495 2.495 0 012 11.5v-9zm10.5-1V9h-8c-.356 0-.694.074-1 .208V2.5a1 1 0 011-1h8zM5 12.25v3.25a.25.25 0 00.4.2l1.45-1.087a.25.25 0 01.3 0L8.6 15.7a.25.25 0 00.4-.2v-3.25a.25.25 0 00-.25-.25h-3.5a.25.25 0 00-.25.25z"/>
                                     </svg>
                                     <div class="name">
-                                        <span>Gabriel-Henrique-Cangane-Ribeiro/telegram-message-router</span>
+                                        <span>Gabriel-Henrique-Cangane-Ribeiro/sports-analytics-etl</span>
                                         <span>created 1 hour ago</span>
                                     </div>
                                 </div>
-                                <div class="field description">Roteador assíncrono de mensagens entre chats do Telegram (Python, Telethon): rotas em YAML, filtro por palavras-chave, deduplicação e sincronização de respostas e edições.</div>
+                                <div class="field description">ETL multi-esporte (futebol e hóquei no gelo) em Python: JSON de resultados para um modelo relacional bronze, silver e gold, com SQLAlchemy e verificações cruzadas em SQL</div>
                                 <div class="field infos">
                                     <div class="language">
                                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
@@ -219,7 +219,7 @@
                                     </svg>
                                     <div class="name">
                                         <span>Gabriel-Henrique-Cangane-Ribeiro/nexo-gamified-productivity-pwa</span>
-                                        <span>created 1 hour ago</span>
+                                        <span>created 2 hours ago</span>
                                     </div>
                                 </div>
                                 <div class="field description">PWA offline em JavaScript puro que organiza tarefas, projetos e habilidades com progressão de jogo (XP, nível, patente). Vite, testes de motor e de interface.</div>
