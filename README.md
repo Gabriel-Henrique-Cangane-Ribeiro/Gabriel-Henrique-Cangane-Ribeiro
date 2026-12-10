@@ -25,6 +25,10 @@ Atuo de ponta a ponta em projetos de dados, da integração das fontes até o da
 | BI | Power BI, DAX, Power Query, Metabase |
 | Infraestrutura | Docker, Git |
 
+## Projetos
+
+- **[nexo-gamified-productivity-pwa](https://github.com/Gabriel-Henrique-Cangane-Ribeiro/nexo-gamified-productivity-pwa)**: PWA offline em JavaScript puro que organiza tarefas, projetos e habilidades com progressão de jogo (XP, nível, patente). Build com Vite, testes automatizados do motor e da interface e integração contínua no GitHub Actions.
+
 ## Para onde estou indo
 
 Meu interesse é o mercado financeiro, e é nele que quero me aprofundar:
