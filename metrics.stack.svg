@@ -125,7 +125,7 @@
                                     </svg>
                                     <div class="name">
                                         <span>Gabriel-Henrique-Cangane-Ribeiro/multi-tenant-medallion-etl</span>
-                                        <span>created 5 days ago</span>
+                                        <span>created 6 days ago</span>
                                     </div>
                                 </div>
                                 <div class="field description">Pipeline ETL multi-tenant em Python (Polars, DuckDB) com camadas bronze, silver e gold, quarentena de dados inválidos e conciliação financeira entre camadas. Dados sintéticos.</div>
@@ -172,7 +172,7 @@
                                     </svg>
                                     <div class="name">
                                         <span>Gabriel-Henrique-Cangane-Ribeiro/sports-analytics-etl</span>
-                                        <span>created 5 days ago</span>
+                                        <span>created 6 days ago</span>
                                     </div>
                                 </div>
                                 <div class="field description">ETL multi-esporte (futebol e hóquei no gelo) em Python: JSON de resultados para um modelo relacional bronze, silver e gold, com SQLAlchemy e verificações cruzadas em SQL</div>
@@ -219,7 +219,7 @@
                                     </svg>
                                     <div class="name">
                                         <span>Gabriel-Henrique-Cangane-Ribeiro/nexo-gamified-productivity-pwa</span>
-                                        <span>created 5 days ago</span>
+                                        <span>created 6 days ago</span>
                                     </div>
                                 </div>
                                 <div class="field description">PWA offline em JavaScript puro que organiza tarefas, projetos e habilidades com progressão de jogo (XP, nível, patente). Vite, testes de motor e de interface.</div>
