@@ -21,12 +21,12 @@
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="292.8445442118401" height="8" fill="#f1e05a"/>
-                    <rect mask="url(#languages-bar)" x="292.8445442118401" y="0" width="156.80328805701978" height="8" fill="#3572A5"/>
-                    <rect mask="url(#languages-bar)" x="449.64783226885993" y="0" width="5.545441661218574" height="8" fill="#3178c6"/>
-                    <rect mask="url(#languages-bar)" x="455.1932739300785" y="0" width="1.8706081899684999" height="8" fill="#012456"/>
-                    <rect mask="url(#languages-bar)" x="457.06388212004697" y="0" width="1.6012362216603957" height="8" fill="#F7E17C"/>
-                    <rect mask="url(#languages-bar)" x="458.6651183417074" y="0" width="1.334881658292606" height="8" fill="#89e051"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="317.9336809218172" height="8" fill="#f1e05a"/>
+                    <rect mask="url(#languages-bar)" x="317.9336809218172" y="0" width="128.59802824125342" height="8" fill="#3572A5"/>
+                    <rect mask="url(#languages-bar)" x="446.5317091630706" y="0" width="4.52527050895603" height="8" fill="#3178c6"/>
+                    <rect mask="url(#languages-bar)" x="451.0569796720266" y="0" width="4.347686024532547" height="8" fill="#b07219"/>
+                    <rect mask="url(#languages-bar)" x="455.40466569655916" y="0" width="3.068853890694706" height="8" fill="#F05138"/>
+                    <rect mask="url(#languages-bar)" x="458.47351958725386" y="0" width="1.52648041274605" height="8" fill="#012456"/>
                 </svg>
                 <div class="row fill-width">
                     <section>
@@ -38,8 +38,8 @@
                                 JavaScript
                             </div>
                             <small>
-                                <div>3.20 MB</div>
-                                <div>63.66%</div>
+                                <div>4.26 MB</div>
+                                <div>69.12%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -51,19 +51,19 @@
                             </div>
                             <small>
                                 <div>60.6 kB</div>
-                                <div>1.21%</div>
+                                <div>0.98%</div>
                             </small>
                         </div>
                         <div class="field language details">
                             <div class="field">
                                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
-                                    <path fill="#F7E17C" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
+                                    <path fill="#F05138" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
                                 </svg>
-                                DAX
+                                Swift
                             </div>
                             <small>
-                                <div>17.5 kB</div>
-                                <div>0.35%</div>
+                                <div>41.1 kB</div>
+                                <div>0.67%</div>
                             </small>
                         </div>
                     </section>
@@ -76,8 +76,20 @@
                                 Python
                             </div>
                             <small>
-                                <div>1.71 MB</div>
-                                <div>34.09%</div>
+                                <div>1.72 MB</div>
+                                <div>27.96%</div>
+                            </small>
+                        </div>
+                        <div class="field language details">
+                            <div class="field">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
+                                    <path fill="#b07219" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
+                                </svg>
+                                Java
+                            </div>
+                            <small>
+                                <div>58.2 kB</div>
+                                <div>0.95%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -89,19 +101,7 @@
                             </div>
                             <small>
                                 <div>20.4 kB</div>
-                                <div>0.41%</div>
-                            </small>
-                        </div>
-                        <div class="field language details">
-                            <div class="field">
-                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
-                                    <path fill="#89e051" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
-                                </svg>
-                                Shell
-                            </div>
-                            <small>
-                                <div>14.6 kB</div>
-                                <div>0.29%</div>
+                                <div>0.33%</div>
                             </small>
                         </div>
                     </section>
@@ -125,7 +125,7 @@
                                     </svg>
                                     <div class="name">
                                         <span>Gabriel-Henrique-Cangane-Ribeiro/multi-tenant-medallion-etl</span>
-                                        <span>created 16 days ago</span>
+                                        <span>created 17 days ago</span>
                                     </div>
                                 </div>
                                 <div class="field description">Pipeline ETL multi-tenant em Python (Polars, DuckDB) com camadas bronze, silver e gold, quarentena de dados inválidos e conciliação financeira entre camadas. Dados sintéticos.</div>
@@ -172,7 +172,7 @@
                                     </svg>
                                     <div class="name">
                                         <span>Gabriel-Henrique-Cangane-Ribeiro/sports-analytics-etl</span>
-                                        <span>created 16 days ago</span>
+                                        <span>created 17 days ago</span>
                                     </div>
                                 </div>
                                 <div class="field description">ETL multi-esporte (futebol e hóquei no gelo) em Python: JSON de resultados para um modelo relacional bronze, silver e gold, com SQLAlchemy e verificações cruzadas em SQL</div>
@@ -219,7 +219,7 @@
                                     </svg>
                                     <div class="name">
                                         <span>Gabriel-Henrique-Cangane-Ribeiro/nexo-gamified-productivity-pwa</span>
-                                        <span>created 16 days ago</span>
+                                        <span>created 18 days ago</span>
                                     </div>
                                 </div>
                                 <div class="field description">PWA offline em JavaScript puro que organiza tarefas, projetos e habilidades com progressão de jogo (XP, nível, patente). Vite, testes de motor e de interface.</div>
