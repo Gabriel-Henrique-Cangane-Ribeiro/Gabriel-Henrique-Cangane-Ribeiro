@@ -21,12 +21,12 @@
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="369.16465354669066" height="8" fill="#f1e05a"/>
-                    <rect mask="url(#languages-bar)" x="369.16465354669066" y="0" width="77.37570236549946" height="8" fill="#3572A5"/>
-                    <rect mask="url(#languages-bar)" x="446.5403559121901" y="0" width="5.3813313087098145" height="8" fill="#b07219"/>
-                    <rect mask="url(#languages-bar)" x="451.9216872208999" y="0" width="4.617160242865762" height="8" fill="#F05138"/>
-                    <rect mask="url(#languages-bar)" x="456.53884746376565" y="0" width="2.5881189926458963" height="8" fill="#3178c6"/>
-                    <rect mask="url(#languages-bar)" x="459.12696645641154" y="0" width="0.8730335435884077" height="8" fill="#012456"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="382.4404090567865" height="8" fill="#f1e05a"/>
+                    <rect mask="url(#languages-bar)" x="382.4404090567865" y="0" width="65.46754079298803" height="8" fill="#3572A5"/>
+                    <rect mask="url(#languages-bar)" x="447.9079498497745" y="0" width="5.1339483521404246" height="8" fill="#b07219"/>
+                    <rect mask="url(#languages-bar)" x="453.041898201915" y="0" width="4.036387090024225" height="8" fill="#F05138"/>
+                    <rect mask="url(#languages-bar)" x="457.0782852919392" y="0" width="2.184747782093452" height="8" fill="#3178c6"/>
+                    <rect mask="url(#languages-bar)" x="459.26303307403265" y="0" width="0.7369669259673499" height="8" fill="#012456"/>
                 </svg>
                 <div class="row fill-width">
                     <section>
@@ -38,8 +38,8 @@
                                 JavaScript
                             </div>
                             <small>
-                                <div>8.65 MB</div>
-                                <div>80.25%</div>
+                                <div>10.6 MB</div>
+                                <div>83.14%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -50,8 +50,8 @@
                                 Java
                             </div>
                             <small>
-                                <div>126 kB</div>
-                                <div>1.17%</div>
+                                <div>142 kB</div>
+                                <div>1.12%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -63,7 +63,7 @@
                             </div>
                             <small>
                                 <div>60.6 kB</div>
-                                <div>0.56%</div>
+                                <div>0.47%</div>
                             </small>
                         </div>
                     </section>
@@ -76,8 +76,8 @@
                                 Python
                             </div>
                             <small>
-                                <div>1.81 MB</div>
-                                <div>16.82%</div>
+                                <div>1.82 MB</div>
+                                <div>14.23%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -88,8 +88,8 @@
                                 Swift
                             </div>
                             <small>
-                                <div>108 kB</div>
-                                <div>1%</div>
+                                <div>112 kB</div>
+                                <div>0.88%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -101,7 +101,7 @@
                             </div>
                             <small>
                                 <div>20.4 kB</div>
-                                <div>0.19%</div>
+                                <div>0.16%</div>
                             </small>
                         </div>
                     </section>
@@ -125,7 +125,7 @@
                                     </svg>
                                     <div class="name">
                                         <span>Gabriel-Henrique-Cangane-Ribeiro/multi-tenant-medallion-etl</span>
-                                        <span>created 19 days ago</span>
+                                        <span>created 20 days ago</span>
                                     </div>
                                 </div>
                                 <div class="field description">Pipeline ETL multi-tenant em Python (Polars, DuckDB) com camadas bronze, silver e gold, quarentena de dados inválidos e conciliação financeira entre camadas. Dados sintéticos.</div>
@@ -172,7 +172,7 @@
                                     </svg>
                                     <div class="name">
                                         <span>Gabriel-Henrique-Cangane-Ribeiro/sports-analytics-etl</span>
-                                        <span>created 19 days ago</span>
+                                        <span>created 20 days ago</span>
                                     </div>
                                 </div>
                                 <div class="field description">ETL multi-esporte (futebol e hóquei no gelo) em Python: JSON de resultados para um modelo relacional bronze, silver e gold, com SQLAlchemy e verificações cruzadas em SQL</div>
@@ -219,7 +219,7 @@
                                     </svg>
                                     <div class="name">
                                         <span>Gabriel-Henrique-Cangane-Ribeiro/nexo-gamified-productivity-pwa</span>
-                                        <span>created 19 days ago</span>
+                                        <span>created 20 days ago</span>
                                     </div>
                                 </div>
                                 <div class="field description">PWA offline em JavaScript puro que organiza tarefas, projetos e habilidades com progressão de jogo (XP, nível, patente). Vite, testes de motor e de interface.</div>
