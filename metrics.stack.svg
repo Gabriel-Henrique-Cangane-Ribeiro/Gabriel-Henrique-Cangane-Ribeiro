@@ -21,12 +21,12 @@
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="394.1473597328821" height="8" fill="#f1e05a"/>
-                    <rect mask="url(#languages-bar)" x="394.1473597328821" y="0" width="55.18796043154932" height="8" fill="#3572A5"/>
-                    <rect mask="url(#languages-bar)" x="449.3353201644314" y="0" width="4.803446737244072" height="8" fill="#b07219"/>
-                    <rect mask="url(#languages-bar)" x="454.1387669016754" y="0" width="3.400094781052339" height="8" fill="#F05138"/>
-                    <rect mask="url(#languages-bar)" x="457.53886168272777" y="0" width="1.8403461724893773" height="8" fill="#3178c6"/>
-                    <rect mask="url(#languages-bar)" x="459.3792078552172" y="0" width="0.6207921447828071" height="8" fill="#012456"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="395.90775967704445" height="8" fill="#f1e05a"/>
+                    <rect mask="url(#languages-bar)" x="395.90775967704445" y="0" width="53.58014412542456" height="8" fill="#3572A5"/>
+                    <rect mask="url(#languages-bar)" x="449.487903802469" y="0" width="4.743638721537713" height="8" fill="#b07219"/>
+                    <rect mask="url(#languages-bar)" x="454.23154252400667" y="0" width="3.379020636492582" height="8" fill="#F05138"/>
+                    <rect mask="url(#languages-bar)" x="457.6105631604993" y="0" width="1.786730518605724" height="8" fill="#3178c6"/>
+                    <rect mask="url(#languages-bar)" x="459.39729367910496" y="0" width="0.602706320894933" height="8" fill="#012456"/>
                 </svg>
                 <div class="row fill-width">
                     <section>
@@ -38,8 +38,8 @@
                                 JavaScript
                             </div>
                             <small>
-                                <div>12.9 MB</div>
-                                <div>85.68%</div>
+                                <div>13.4 MB</div>
+                                <div>86.07%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -50,8 +50,8 @@
                                 Java
                             </div>
                             <small>
-                                <div>158 kB</div>
-                                <div>1.04%</div>
+                                <div>161 kB</div>
+                                <div>1.03%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -63,7 +63,7 @@
                             </div>
                             <small>
                                 <div>60.6 kB</div>
-                                <div>0.4%</div>
+                                <div>0.39%</div>
                             </small>
                         </div>
                     </section>
@@ -77,7 +77,7 @@
                             </div>
                             <small>
                                 <div>1.82 MB</div>
-                                <div>12%</div>
+                                <div>11.65%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -88,8 +88,8 @@
                                 Swift
                             </div>
                             <small>
-                                <div>112 kB</div>
-                                <div>0.74%</div>
+                                <div>114 kB</div>
+                                <div>0.73%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -125,7 +125,7 @@
                                     </svg>
                                     <div class="name">
                                         <span>Gabriel-Henrique-Cangane-Ribeiro/multi-tenant-medallion-etl</span>
-                                        <span>created 21 days ago</span>
+                                        <span>created 22 days ago</span>
                                     </div>
                                 </div>
                                 <div class="field description">Pipeline ETL multi-tenant em Python (Polars, DuckDB) com camadas bronze, silver e gold, quarentena de dados inválidos e conciliação financeira entre camadas. Dados sintéticos.</div>
@@ -172,7 +172,7 @@
                                     </svg>
                                     <div class="name">
                                         <span>Gabriel-Henrique-Cangane-Ribeiro/sports-analytics-etl</span>
-                                        <span>created 21 days ago</span>
+                                        <span>created 22 days ago</span>
                                     </div>
                                 </div>
                                 <div class="field description">ETL multi-esporte (futebol e hóquei no gelo) em Python: JSON de resultados para um modelo relacional bronze, silver e gold, com SQLAlchemy e verificações cruzadas em SQL</div>
@@ -219,7 +219,7 @@
                                     </svg>
                                     <div class="name">
                                         <span>Gabriel-Henrique-Cangane-Ribeiro/nexo-gamified-productivity-pwa</span>
-                                        <span>created 21 days ago</span>
+                                        <span>created 22 days ago</span>
                                     </div>
                                 </div>
                                 <div class="field description">PWA offline em JavaScript puro que organiza tarefas, projetos e habilidades com progressão de jogo (XP, nível, patente). Vite, testes de motor e de interface.</div>
